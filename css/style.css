@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Hammersmith+One&family=Headland+One&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.flex {
+    display: flex;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    width: 100%;
+    max-width: 1440px;
+    height: 150px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ------------------header---------------- */
+.header-wrap {
+    justify-content: center;
+    gap: 214px;
+    align-items: center;
+
+    .logo {
+        margin-top: 27px;
+    }
+
+    background-color: #2B4A61DE;
+    opacity: 0.87;
+    background-image: url(../images/Rectangle\ 20.png);
+}
+
+.header-menu {
+    gap: 40px;
+
+    a {
+        font-family: "Inter", sans-serif;
+        font-weight: 300;
+        font-size: 20px;
+        line-height: 100%;
+        color: #FFFFFF;
+    }
+}
+
+.header-item:nth-child(1) a {
+    color: #26C6EA;
+    font-weight: 600;
+}
+
+.header-btn {
+    width: 141px;
+    height: 42px;
+    background-color: #26C7EA;
+    border: none;
+    font-family: "Headland One", serif;
+
+    font-size: 20px;
+    line-height: 100%;
+    font-weight: 400;
+    color: #0B0E66;
+
+
+}
+
+.header-info {
+    gap: 50px;
+}
+
+.header-switcher {
+    align-items: center;
+    gap: 10px;
+
+    p {
+        font-family: "Hammersmith One", sans-serif;
+        font-size: 16px;
+        line-height: 100%;
+        font-weight: 400;
+        color: #FFFFFF;
+    }
+}
+/* ----------------sec1------------- */
+.sec1-wrap{
+    position: relative;
+    margin-top: -22px;
+    height: 740px;
+    background-image: url(../images/Group\ 48\ 1.png);
+}
+.sec1-social{
+    position: absolute;
+    gap: 25px;
+    bottom: 51px;
+    right: 100px;
+}
+.sec1-btn{
+    width: 260px;
+    height: 80px;
+    border: 3px solid #26C7EA;
+    background-color: #0B0E66;
+    color: #26C7EA;
+     font-family: "Headland One", serif;
+
+    font-size: 24px;
+    line-height: 100%;
+    font-weight: 400;
+    position: absolute;
+    left: 100px;
+    bottom: 240px;
+}
+pre{
+    position: absolute;
+    width: 376px;
+    height: 123px;
+
+    top: 247px;
+    bottom: 270px;
+
+    font-family: "Inter", serif;
+
+    font-size: 20px;
+    line-height: 100%;
+    font-weight: 400;
+    color: #FFFFFF;
+}
